@@ -64,7 +64,7 @@ Requires JDK 21+. The Gradle wrapper is included, so no local Gradle install is 
 ./gradlew build
 ```
 
-The jar lands in `build/libs/`. Built against the Spigot 26.3 API; runs on 26.2 and 26.3.
+The jar lands in `build/libs/`. Built against the Spigot 26.4 API; runs on 26.2 through 26.4.
 
 ## Reporting bugs
 
